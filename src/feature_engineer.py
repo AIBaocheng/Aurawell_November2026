@@ -2,11 +2,11 @@ import numpy as np
 import pandas as pd
 from sklearn.base import BaseEstimator, TransformerMixin
 
-# feature branch
+
 # By putting (BaseEstimator, TransformerMixin) in the parentheses, our class
 # "inherits" behaviors from Scikit-Learn. This means Scikit-Learn will recognize
 # our custom class as a valid piece of a machine learning pipeline. 
-# noting main after feature branch
+
 class FeatureEngineer(BaseEstimator, TransformerMixin):
     # __init__ is the "constructor". It runs exactly once when we create a new
     # instance of this class. It's where we set up the initial configuration.
